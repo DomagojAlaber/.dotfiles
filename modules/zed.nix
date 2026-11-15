@@ -9,6 +9,11 @@
         lsp_fetch_timeout_ms = 0;
       };
 
+      diagnostics.inline = {
+        enabled = true;
+        max_severity = "warning";
+      };
+
       context_servers = {
         "svelte-mcp" = {
           enabled = true;
