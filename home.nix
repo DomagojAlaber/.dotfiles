@@ -163,7 +163,6 @@ in
     nettools
     nicotine-plus
     ffmpeg
-    floorp-bin
     librewolf
     vivaldi
     nixd
@@ -202,6 +201,7 @@ in
     nh
     z-library-desktop
     prismlauncher
+    brave-origin
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
