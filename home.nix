@@ -164,7 +164,6 @@ in
     nicotine-plus
     ffmpeg
     librewolf
-    vivaldi
     nixd
     killall
     svelte-language-server
