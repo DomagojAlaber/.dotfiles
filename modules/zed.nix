@@ -81,6 +81,7 @@
         context = "Workspace";
         bindings = {
           "ctrl-alt-b" = "workspace::ToggleRightDock";
+          "ctrl-t" = "project_symbols::Toggle";
         };
       }
       {
@@ -110,6 +111,7 @@
       {
         context = "VimControl && !menu";
         bindings = {
+          "ctrl-t" = "project_symbols::Toggle";
           "ctrl-u" = [
             "action::Sequence"
             [
