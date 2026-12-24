@@ -61,9 +61,9 @@
 
       icon_theme = "Catppuccin Mocha";
       vim_mode = true;
-      ui_font_size = 15;
+      ui_font_size = 19;
       buffer_font_family = "Iosevka Nerd Font";
-      buffer_font_size = 14;
+      buffer_font_size = 18;
 
       file_finder = {
         modal_max_width = "medium";
